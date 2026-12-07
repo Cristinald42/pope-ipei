@@ -4,6 +4,9 @@ Página web estática de una sola página, creada con HTML, CSS y JavaScript, si
 dependencias externas ni proceso de compilación. Está pensada para publicarse en
 GitHub Pages y abrirse directamente en cualquier navegador.
 
+- **Web publicada:** <https://cristinald42.github.io/pope-ipei/>
+- **Repositorio:** <https://github.com/Cristinald42/pope-ipei>
+
 ## Contenido
 
 - `index.html` — estructura y textos del portafolio.
@@ -17,6 +20,9 @@ Haz doble clic en `index.html`. Se abrirá en el navegador con todos los estilos
 el JavaScript funcionando, sin necesidad de instalar nada.
 
 ## Publicarla en GitHub Pages
+
+> El repositorio ya está creado y la web publicada. Esta sección queda como
+> referencia por si necesitas recrearlo o moverlo a otra cuenta.
 
 ### 1. Crear el repositorio
 
